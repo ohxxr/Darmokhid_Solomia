@@ -1,12 +1,22 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
-namespace lab2_var1
+namespace Lab1Variant3
 {
-    internal class Triangle
+  
+    public class Triangle : Shape
     {
+        public double BaseLength { get; set; }
+        public double Height { get; set; }
+
+        public Triangle(double baseLength, double height) : base("Трикутник")
+        {
+            BaseLength = baseLength;
+            Height = height;
+        }
+
+        public override double CalculateArea()
+        {
+            return 0.5 * BaseLength * Height;
+        }
     }
 }

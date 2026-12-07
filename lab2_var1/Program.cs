@@ -93,6 +93,9 @@ namespace Lab1Variant3
             Shape circle = new Circle(3.0);
             circle.DisplayInfo();
 
+            Shape triangle = new Triangle(6.0, 4.0);
+            triangle.DisplayInfo();
+
             Console.WriteLine("Натисніть будь-яку клавішу для завершення...");
             Console.ReadKey();
         }
